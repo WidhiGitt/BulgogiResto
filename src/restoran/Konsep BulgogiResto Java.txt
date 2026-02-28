@@ -1,0 +1,4 @@
+//Konsep BulgogiResto Java
+//Widhi sebagai owner system dan punya karyawan untuk dijadikan pendamping saat system digunakan oleh client
+//Role pada system terdiri dari: Manager (role tertinggi di restoran), Admin (role di tengah untuk menghandle data restoran), Kitchen (role lainnya sebagai staff yang mengkonfirmasi selesainya produk), Cashier (role Utama sebagai pengguna POS)
+//Alur penggunaan POS: Cashier melayani permintaan Customer, Order masuk ke display Kitchen's staff, Kitchen's Staff verifikasi order sebagai selesai jika makanan sudah diserahkan ke customer (sudah termasuk meja yang occupied dan order masuk ke display manager juga history di setiap display)
